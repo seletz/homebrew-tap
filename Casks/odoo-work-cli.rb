@@ -6,25 +6,25 @@ cask "odoo-work-cli" do
     end
   end
 
-  version "0.9.2"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      sha256 "292216574bd8d531b3fdb6bea200afca0edb3a9ccfff3673185c085a6a095b1f"
+      sha256 "a5cee2b0e7c4aa3cdf86fa4d1325a8f561afab690f2cf744bcd55c425914e71e"
       url "https://github.com/seletz/odoo-work-cli/releases/download/v#{version}/odoo-work-cli-v#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "1f1016ab0f6a0ee95964c5dcf789a3178ca4c856c64c4d777e7bea26856ec081"
+      sha256 "4b2512c6feece9a913085025cb9495706adb73e144a653dca06f42fbb64a8903"
       url "https://github.com/seletz/odoo-work-cli/releases/download/v#{version}/odoo-work-cli-v#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a51c72551356e474c9d780febaeaa25610966e4c50156e90f02f2702a00eb797"
+      sha256 "5d0e2ddb4e8ac3192e9c7c9862465f7d9636df1c7ccff76d228b3bbf532e97ef"
       url "https://github.com/seletz/odoo-work-cli/releases/download/v#{version}/odoo-work-cli-v#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "1f10e0899f997f616489aee485185708e59056e8797325dd24c47237668a180d"
+      sha256 "075b2eb44696821bbb91f90495741ec4df1b565f42f0b1487b908f0af89db347"
       url "https://github.com/seletz/odoo-work-cli/releases/download/v#{version}/odoo-work-cli-v#{version}-linux-amd64.tar.gz"
     end
   end
@@ -48,8 +48,11 @@ cask "odoo-work-cli" do
   manpage "man/man1/odoo-work-cli-completion.1"
   manpage "man/man1/odoo-work-cli-config-install.1"
   manpage "man/man1/odoo-work-cli-config.1"
+  manpage "man/man1/odoo-work-cli-day.1"
+  manpage "man/man1/odoo-work-cli-doctor.1"
   manpage "man/man1/odoo-work-cli-entries-add.1"
   manpage "man/man1/odoo-work-cli-entries-delete.1"
+  manpage "man/man1/odoo-work-cli-entries-import.1"
   manpage "man/man1/odoo-work-cli-entries-update.1"
   manpage "man/man1/odoo-work-cli-entries.1"
   manpage "man/man1/odoo-work-cli-fields.1"
